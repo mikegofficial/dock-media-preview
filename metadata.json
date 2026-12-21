@@ -1,0 +1,12 @@
+{
+  "uuid": "dock-media-preview@mikeg.local",
+  "name": "Dock Media Preview",
+  "description": "Minimal dock hover card with track info, Previous / Play-Pause / Next controls, and Spotify Liked Songs save/unsave toggle on Dash to Dock.",
+  "shell-version": [
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1
+}

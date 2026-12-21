@@ -1,0 +1,122 @@
+.dock-media-preview-content {
+    padding: 10px 12px 11px 12px;
+    spacing: 10px;
+    min-width: 244px;
+    max-width: 280px;
+}
+
+.dock-media-preview-header {
+    spacing: 6px;
+}
+
+.dock-media-preview-track-btn {
+    padding: 3px 5px 3px 3px;
+    border-radius: 8px;
+    transition-duration: 120ms;
+}
+
+.dock-media-preview-track-btn:hover {
+    background-color: rgba(128, 128, 128, 0.16);
+}
+
+.dock-media-preview-track-row {
+    spacing: 10px;
+}
+
+.dock-media-preview-art-bin {
+    width: 44px;
+    height: 44px;
+    border-radius: 7px;
+}
+
+.dock-media-preview-art-icon {
+    border-radius: 7px;
+}
+
+.dock-media-preview-titles {
+    spacing: 2px;
+}
+
+.dock-media-preview-title {
+    font-weight: 700;
+    font-size: 10pt;
+    max-width: 158px;
+}
+
+.dock-media-preview-subtitle {
+    font-size: 8.8pt;
+    opacity: 0.72;
+    max-width: 158px;
+}
+
+.dock-media-preview-save-btn {
+    padding: 6px;
+    border-radius: 99px;
+    opacity: 0.82;
+    transition-duration: 120ms;
+}
+
+.dock-media-preview-save-btn:hover {
+    opacity: 1.0;
+    background-color: rgba(128, 128, 128, 0.22);
+}
+
+.dock-media-preview-save-btn:active {
+    background-color: rgba(128, 128, 128, 0.34);
+}
+
+.dock-media-preview-save-btn.is-saved {
+    opacity: 1.0;
+}
+
+.dock-media-preview-save-btn.is-saved:hover {
+    opacity: 0.85;
+    background-color: rgba(30, 215, 96, 0.16);
+}
+
+.dock-media-preview-save-btn.is-unconfigured {
+    opacity: 0.55;
+}
+
+.dock-media-preview-save-btn.is-unconfigured:hover {
+    opacity: 0.95;
+}
+
+.dock-media-preview-save-btn.is-loading {
+    opacity: 0.45;
+}
+
+.dock-media-preview-status {
+    font-size: 8pt;
+    opacity: 0.72;
+    max-width: 248px;
+}
+
+.dock-media-preview-controls {
+    spacing: 12px;
+    padding-top: 1px;
+}
+
+.dock-media-preview-ctrl-btn {
+    padding: 7px;
+    border-radius: 99px;
+    background-color: rgba(128, 128, 128, 0.16);
+    transition-duration: 120ms;
+}
+
+.dock-media-preview-ctrl-btn:hover {
+    background-color: rgba(128, 128, 128, 0.28);
+}
+
+.dock-media-preview-ctrl-btn:active {
+    background-color: rgba(128, 128, 128, 0.38);
+}
+
+.dock-media-preview-play-btn {
+    padding: 8px 13px;
+    background-color: rgba(128, 128, 128, 0.24);
+}
+
+.dock-media-preview-play-btn:hover {
+    background-color: rgba(128, 128, 128, 0.36);
+}
