@@ -6,9 +6,9 @@ A minimal GNOME Shell extension for **Dash to Dock** that displays a compact hov
 
 ### Hover Card
 
-| Track Saved (`✓`) | Track Not Saved (`+`) |
+| Track Not Saved (`+`) | Track Saved (`✓`) |
 | :---: | :---: |
-| ![Hover card showing liked track](screenshots/hover-card-liked.png) | ![Hover card showing unsaved track](screenshots/hover-card-unsaved.png) |
+| ![Hover card showing unsaved track](screenshots/hover-card-unsaved.png) | ![Hover card showing liked track](screenshots/hover-card-liked.png) |
 
 ### Synced with Spotify
 
@@ -74,3 +74,7 @@ Credentials and refresh tokens are stored locally in `~/.config/dock-media-previ
 # Disconnect Spotify (removes stored tokens)
 ~/.local/share/gnome-shell/extensions/dock-media-preview@mikeg.local/spotify-auth.py --logout
 ```
+
+---
+
+Made with ❤️ using Gemini Neon High in Antigravity CLI
