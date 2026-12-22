@@ -2,6 +2,22 @@
 
 A minimal GNOME Shell extension for **Dash to Dock** that displays a compact hover card for Spotify and other MPRIS media players — with album art, track title & artist, Previous / Play-Pause / Next controls, and a **Spotify Liked Songs** save/unsave toggle button.
 
+## Screenshots
+
+### Hover Card
+
+| Track Saved (`✓`) | Track Not Saved (`+`) |
+| :---: | :---: |
+| ![Hover card showing liked track](screenshots/hover-card-liked.png) | ![Hover card showing unsaved track](screenshots/hover-card-unsaved.png) |
+
+### Synced with Spotify
+
+<img src="screenshots/spotify-liked-sync.png" alt="Spotify desktop app showing the synced Liked Song state" width="760">
+
+### Preferences & One-Time Spotify Setup
+
+<img src="screenshots/preferences.png" alt="Dock Media Preview Preferences window" width="480">
+
 ## Features
 
 - **Minimal hover card**: Compact media card on dock icon hover (no bulky window screenshot). Click the album art or title to focus and raise the player window.
